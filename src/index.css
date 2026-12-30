@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Fredoka:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 44%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 47.4% 11.2%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 47.4% 11.2%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 74% 46%;
+    --destructive-foreground: 210 40% 98%;
+    --ring: 215.4 16.3% 44%;
+    --radius: 1rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --font-sans: 'Fredoka', system-ui, sans-serif;
+    --font-display: 'Bricolage Grotesque', 'Fredoka', sans-serif;
+    --font-mono: 'Courier New', monospace;
+    --shadow-x: 0px;
+    --shadow-y: 1px;
+    --shadow-blur: 2px;
+    --shadow-spread: 0px;
+    --shadow-opacity: 0.05;
+    --shadow-color: #000000;
+    --shadow-rgb: 0 0 0;
+    --shadow-2xs: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / calc(var(--shadow-opacity) * 0.5));
+    --shadow-xs: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / calc(var(--shadow-opacity) * 0.5));
+    --shadow-sm: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / var(--shadow-opacity)), var(--shadow-x) calc(var(--shadow-y) / 4) calc(var(--shadow-blur) / 2) calc(var(--shadow-spread) - 1px) rgb(var(--shadow-rgb) / var(--shadow-opacity));
+    --shadow: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / var(--shadow-opacity)), var(--shadow-x) calc(var(--shadow-y) / 2) calc(var(--shadow-blur) / 2) calc(var(--shadow-spread) - 1px) rgb(var(--shadow-rgb) / var(--shadow-opacity));
+    --shadow-md: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / var(--shadow-opacity)), var(--shadow-x) calc(var(--shadow-y) / 2) calc(var(--shadow-blur) * 2) calc(var(--shadow-spread) - 1px) rgb(var(--shadow-rgb) / var(--shadow-opacity));
+    --shadow-lg: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / var(--shadow-opacity)), var(--shadow-x) var(--shadow-y) calc(var(--shadow-blur) * 3) calc(var(--shadow-spread) - 1px) rgb(var(--shadow-rgb) / var(--shadow-opacity));
+    --shadow-xl: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / var(--shadow-opacity)), var(--shadow-x) calc(var(--shadow-y) * 2) calc(var(--shadow-blur) * 5) calc(var(--shadow-spread) - 1px) rgb(var(--shadow-rgb) / var(--shadow-opacity));
+    --shadow-2xl: var(--shadow-x) var(--shadow-y) var(--shadow-blur) var(--shadow-spread) rgb(var(--shadow-rgb) / calc(var(--shadow-opacity) * 2.5));
+  }
+
+  .dark {
+    --background: 200 30% 5%;
+    --foreground: 150 30% 94%;
+    --muted: 190 20% 12%;
+    --muted-foreground: 160 10% 66%;
+    --accent: 180 25% 14%;
+    --accent-foreground: 150 30% 94%;
+    --popover: 195 28% 8%;
+    --popover-foreground: 150 30% 94%;
+    --border: 170 20% 20%;
+    --input: 170 20% 20%;
+    --card: 195 28% 8%;
+    --card-foreground: 150 30% 94%;
+    --primary: 148 88% 58%;
+    --primary-foreground: 200 40% 6%;
+    --secondary: 285 80% 68%;
+    --secondary-foreground: 200 40% 6%;
+    --destructive: 14 90% 64%;
+    --destructive-foreground: 0 63% 10%;
+    --ring: 148 88% 58%;
+    --chart-1: 148 88% 58%;
+    --chart-2: 285 80% 68%;
+    --chart-3: 45 95% 62%;
+    --chart-4: 190 90% 60%;
+    --chart-5: 14 90% 64%;
+    --sidebar-background: 200 30% 5%;
+    --sidebar-foreground: 150 30% 94%;
+    --sidebar-primary: 148 88% 58%;
+    --sidebar-primary-foreground: 200 40% 6%;
+    --sidebar-accent: 180 25% 14%;
+    --sidebar-accent-foreground: 150 30% 94%;
+    --sidebar-border: 170 20% 20%;
+    --sidebar-ring: 148 88% 58%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+.font-display{font-family:var(--font-display)}
+.chunky{border:3px solid hsl(200 40% 2%);box-shadow:4px 4px 0 hsl(200 40% 2%),inset 0 1px 0 hsl(0 0% 100%/.08)}
+.glass{background:hsl(195 30% 10%/.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.btn-chunky{border:3px solid hsl(200 40% 2%);box-shadow:3px 3px 0 hsl(200 40% 2%);transition:transform .12s,box-shadow .12s}
+.btn-chunky:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 hsl(200 40% 2%)}
+.btn-chunky:active{transform:translate(2px,2px);box-shadow:1px 1px 0 hsl(200 40% 2%)}
+.garden-bg{background:radial-gradient(80% 60% at 20% 0%,hsl(148 90% 50%/calc(var(--health,.6)*.18)),transparent 60%),radial-gradient(60% 50% at 90% 20%,hsl(285 80% 60%/calc(var(--health,.6)*.14)),transparent 60%),radial-gradient(70% 60% at 50% 110%,hsl(190 90% 50%/calc(var(--health,.6)*.12)),transparent 60%),hsl(var(--background));filter:saturate(calc(.45 + var(--health,.6)*.75));transition:filter 1.2s}
+@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@keyframes wobble{0%,100%{transform:rotate(0) scale(1)}25%{transform:rotate(-6deg) scale(1.04,.96)}50%{transform:rotate(5deg) scale(.96,1.05)}75%{transform:rotate(-3deg)}}
+@keyframes jitter{0%,100%{transform:translate(0,0)}20%{transform:translate(-1.5px,1px)}40%{transform:translate(1.5px,-1px)}60%{transform:translate(-1px,-1.5px)}80%{transform:translate(1px,1.5px)}}
+@keyframes shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-4deg)}40%{transform:rotate(4deg)}60%{transform:rotate(-3deg)}80%{transform:rotate(3deg)}}
+@keyframes glowpulse{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes stink{0%{transform:translateY(4px);opacity:0}40%{opacity:.9}100%{transform:translateY(-10px);opacity:0}}
+@keyframes sweat{0%{transform:translateY(0);opacity:1}100%{transform:translateY(10px);opacity:0}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes rise{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:1}100%{transform:translateY(-140px) scale(1.1);opacity:0}}
+@keyframes walk{0%{transform:translateX(-40px)}100%{transform:translateX(calc(100vw + 40px))}}
+@keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.a-sway{animation:sway 4s ease-in-out infinite;transform-origin:50% 100%}
+.a-wobble{animation:wobble .9s ease-in-out infinite;transform-origin:50% 100%}
+.a-jitter{animation:jitter .25s linear infinite}
+.a-shake{animation:shake .5s ease-in-out infinite;transform-origin:50% 100%}
+.a-glow{animation:glowpulse 2.4s ease-in-out infinite}
+.a-stink{animation:stink 1.8s ease-in infinite}
+.a-sweat{animation:sweat 1.4s ease-in infinite}
+.a-floaty{animation:floaty 3s ease-in-out infinite}
+.frozen *{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){*{animation-duration:0s!important}}
+
+.font-pixel{font-family:'Pixelify Sans',monospace;letter-spacing:.02em}
+.pix-panel{background:hsl(195 30% 9%/.8);border:3px solid #000;box-shadow:4px 4px 0 #000,inset 0 0 0 2px hsl(170 30% 22%);backdrop-filter:blur(10px)}
+.pix-btn{border:3px solid #000;box-shadow:3px 3px 0 #000;font-weight:600;transition:transform .08s,box-shadow .08s}
+.pix-btn:not(:disabled):hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 #000}
+.pix-btn:not(:disabled):active{transform:translate(2px,2px);box-shadow:1px 1px 0 #000}
